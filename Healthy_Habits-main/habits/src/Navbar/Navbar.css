@@ -1,0 +1,89 @@
+/* Base styles for navigation */
+.nav {
+    display: flex;  /* Use flexbox for desktop layout */
+    justify-content: space-between;
+    align-items: center;  /* Center items vertically */
+    padding: 0 20px;
+    position: -webkit-sticky; /* For Safari */
+    position: sticky; /* Make navbar sticky */
+    top: 0; /* Stick to the top */
+    background-color: white;
+    z-index: 1000; /* Ensure it stays on top */
+    height: max-content;
+    /* box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); Optional: Add a shadow effect */
+}
+
+.nav .ul {
+    display: flex; /* Use flexbox for horizontal layout */
+    justify-content: flex-end;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.logo-li {
+    margin-right: auto; 
+    margin-top: none; /* Push logo to the left */
+}
+
+.logo {
+    height: 51px;
+    width: auto;
+    padding-top: 1px;
+}
+
+.li {
+    list-style-type: none;
+    margin-left: 10px;
+    color: white;
+    padding-left: 20px;
+    text-align: center;
+    padding-top: 30px;
+    font-size: 17px;
+}
+
+Link {
+    color: whitesmoke !important;
+    font-size: medium !important;
+    text-decoration: none !important;
+    text-align: center;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .nav {
+        flex-direction: column;  /* Stack items vertically on small screens */
+        align-items: flex-start;  /* Align items to the left */
+        padding: 10px;
+    }
+
+    .nav .ul {
+        flex-direction: column;  /* Stack links vertically */
+        width: 100%;
+        padding-left: 0;
+    }
+
+    .li {
+        margin: 10px 0;  /* Increase spacing between list items */
+    }
+
+    .logo-li {
+        margin-right: 0;
+        margin-bottom: 20px;  /* Add space below logo */
+    }
+}
+
+/* For very small screens like mobile portrait */
+@media (max-width: 480px) {
+    .nav {
+        padding: 10px;
+    }
+
+    .nav .ul {
+        width: 100%;
+    }
+
+    .li {
+        font-size: 14px;  /* Adjust font size for smaller screens */
+    }
+}

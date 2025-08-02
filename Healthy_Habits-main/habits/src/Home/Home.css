@@ -1,0 +1,230 @@
+/* General Body Styles */
+/* body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7fa;
+    background-image: url('https://static.vecteezy.com/system/resources/previews/022/821/191/large_2x/healthy-eating-habits-for-a-happy-life-world-health-day-design-background-with-copy-space-generative-ai-free-photo.jpeg');
+    color: #333;
+  } */
+  
+  .carousel-container {
+    position: relative;
+    max-width:1000px;
+    margin: 0 auto;
+  }
+  
+  
+  /* Adjusting the height of the carousel */
+  .carousel-slide img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.1s ease;
+  }
+  
+  
+  .carousel-slide img:hover {
+    transform: scale(1.05); /* Slight zoom effect on hover */
+  }
+  
+  /* Text under Carousel */
+  .carousel-text {
+    margin-top: 20px;
+    padding: 20px;
+    background-color:whitesmoke;
+    border-radius: 8px;
+    font-size: 1px !important;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(9, 9, 9, 0.963);
+  }
+  
+  .carousel-text h3 {
+    color: #555;
+    line-height: 1.6;
+  }
+  
+  /* Slick Dots */
+  .slick-dots {
+    position: absolute;
+    bottom: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    padding: 0;
+  }
+  
+  .slick-dots li button:before {
+    color: #888;
+    font-size: 12px;
+    transition: color 0.3s ease;
+  }
+  
+  .slick-dots li.slick-active button:before {
+    color: #333;
+    font-size: 14px;
+  }
+  
+  /* Habit Tracker Section */
+  .habit-tracker {
+    margin-top: 60px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    /* box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); */
+    max-width: 900px;
+    margin: 50px auto;
+    box-shadow: 0 2px 6px rgba(9, 9, 9, 0.963);
+  }
+  
+  .habit-tracker h2 {
+    font-size: 2rem;
+    color: #444;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .habit-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 10px;
+    /* box-shadow: 0 2px 6px rgba(9, 9, 9, 0.750); */
+
+  }
+  
+  .habit-card {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.750);
+    transition: transform 0.3s ease;
+  }
+  
+  .habit-card:hover {
+    transform: translateY(-10px); /* Slight lift effect */
+  }
+  
+  .habit-card.completed {
+    background-color: #d4edda;
+  }
+  
+  .habit-card.not-completed {
+    background-color: #f8d7da;
+  }
+  
+  .habit-card button {
+    background-color: #007bff;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .habit-card button:hover {
+    background-color: #0056b3;
+  }
+  
+  /* Dashboard Overview Section */
+  .dashboard {
+    background-color: #fff;
+    margin-top: 40px;
+    padding: 20px;
+    border-radius: 10px;
+    /* box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); */
+    max-width: 900px;
+    margin: 50px auto;
+    box-shadow: 0 2px 6px rgba(9, 9, 9, 0.750);
+  }
+  
+  .dashboard h2 {
+    font-size: 1.8rem;
+    color: #444;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    
+  }
+  
+  .stat-card {
+    background-color: #e9ecef;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    flex: 1;
+    /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); */
+    box-shadow: 0 2px 6px rgba(9, 9, 9, 0.750);
+  }
+  
+  .stat-card h3 {
+    font-size: 2rem;
+    color: #333;
+  }
+  
+  .stat-card p {
+    font-size: 1rem;
+    color: #777;
+  }
+  
+  /* Quick Actions Section */
+  .quick-actions {
+    margin-top: 40px;
+    text-align: center;
+  }
+  
+  .quick-actions button {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+  }
+  
+  .quick-actions button:hover {
+    background-color: #218838;
+  }
+  
+  /* Mobile Responsiveness */
+  @media (max-width: 768px) {
+    .carousel-container {
+      padding-top: 20px;
+    }
+  
+    .carousel-text {
+      padding: 15px;
+      font-size: 1rem;
+    }
+  
+    .habit-list {
+      grid-template-columns: 1fr 1fr;
+    }
+  
+    .habit-card button {
+      padding: 6px 12px;
+    }
+  
+    .dashboard {
+      padding: 15px;
+    }
+  
+    .stat-card {
+      padding: 15px;
+    }
+  
+    .quick-actions button {
+      padding: 8px 16px;
+    }
+  }

@@ -1,0 +1,37 @@
+/* HealthyTips.css */
+.healthy-tips {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f0f8ff; /* Light blue background */
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .tips-title {
+    text-align: center;
+    color: #2c3e50; /* Darker blue color */
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .tips-list {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .tip-item {
+    background-color: #ffffff;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    border-left: 5px solid #28a745; /* Green border for a fresh look */
+    font-size: 16px;
+    color: #333;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  }
+  
+  .tip-item:hover {
+    background-color: #e8f5e9; /* Light green on hover */
+  }
+  

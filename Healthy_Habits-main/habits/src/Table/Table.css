@@ -1,0 +1,130 @@
+/* Table styles */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 16px;
+  text-align: left;
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Table header styles */
+thead {
+  background-color: #007bff;
+  color: #ffffff;
+}
+
+thead tr {
+  font-weight: bold;
+}
+
+th, td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Alternate row color and hover effect */
+tbody tr:nth-child(even) {
+  background-color: #f3f3f3;
+}
+
+tbody tr:hover {
+  background-color: #e0e0e0;
+  cursor: pointer;
+}
+
+/* Button styles */
+button {
+  padding: 8px 12px;
+  margin: 5px;
+  font-size: 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+button:nth-child(1) {
+  background-color: #28a745;
+  color: #ffffff;
+}
+
+button:nth-child(2) {
+  background-color: #dc3545;
+  color: #ffffff;
+}
+
+button:nth-child(3) {
+  background-color: #17a2b8;
+  color: #ffffff;
+}
+
+/* Input field styles */
+input {
+  width: 90%;
+  padding: 8px;
+  margin: 4px 0;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Responsive styles for mobile screens */
+@media (max-width: 768px) {
+  table {
+      font-size: 14px; /* Slightly smaller font size for mobile */
+  }
+
+  th, td {
+      padding: 10px 12px; /* Slightly smaller padding */
+  }
+
+  input {
+      width: 100%; /* Input fields will take full width on mobile */
+      padding: 10px;
+  }
+
+  button {
+      font-size: 12px; /* Smaller font size for buttons */
+      padding: 6px 10px;
+  }
+
+  /* Stack buttons vertically in smaller screen widths */
+  button {
+      width: 100%; /* Button takes full width */
+      margin-bottom: 10px; /* Spacing between buttons */
+  }
+
+  /* For very small screens */
+  @media (max-width: 480px) {
+      table {
+          font-size: 12px; /* Even smaller font size */
+      }
+
+      th, td {
+          padding: 8px 10px;
+      }
+
+      button {
+          padding: 5px 8px;
+      }
+  }
+}
